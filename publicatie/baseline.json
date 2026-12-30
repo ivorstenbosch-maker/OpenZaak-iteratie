@@ -1,0 +1,86 @@
+{
+  "schema": "agm.openapi-baseline/1.0",
+  "repository": "open-zaak/open-zaak",
+  "commit": "ee0766ec6ffa08d244e42843cdab2a7a43bfe155",
+  "selectie": "Open Zaak main-snapshot 24 december 2026 · Zaken API 1.7.0 (geen vastgestelde releasebaseline)",
+  "licentie": "EUPL-1.2; originele licentietekst en bronvermeldingen in baseline/LICENSE.md",
+  "registratie": {
+    "id": "zrc",
+    "naam": "Zakenregistratie (ZRC)",
+    "scope": "Raadplegen en itereren op de bestaande Zaken API en de geselecteerde modelklassen van Open Zaak. Alleen ontwerp- en broncodegegevens."
+  },
+  "afbakening": "ZRC: alle gepubliceerde API-operaties, benoemde schema’s en direct gedeclareerde schema-eigenschappen uit de OAS; statische Python-modelklassen, velden en relatievelden uit vier geselecteerde bestanden. Geen runtime-analyse, geen normconformiteitstoets, geen gegevens uit een operationele registratie, geen vastgesteld conceptueel ontwerp. Catalogi, Documenten, Besluiten en Autorisaties vallen buiten deze eerste proef.",
+  "bronnen": [
+    {
+      "id": "zaken",
+      "rol": "openapi",
+      "upstream": "src/openzaak/components/zaken/openapi.yaml",
+      "lokaal": "baseline/zaken-openapi.yaml",
+      "blob": "3a5c96782e82a08531b8c6bfd275f393fd848b45"
+    },
+    {
+      "id": "licentie",
+      "rol": "licentie",
+      "upstream": "LICENSE.md",
+      "lokaal": "baseline/LICENSE.md",
+      "blob": "e421bd46542451ca999dcf201a62d5b73ade313f"
+    },
+    {
+      "id": "model-zaken",
+      "rol": "python-model",
+      "upstream": "src/openzaak/components/zaken/models/zaken.py",
+      "lokaal": "baseline/src/openzaak/components/zaken/models/zaken.py",
+      "blob": "8524d2f627c93fa1e43906e44f1f7d96fd009196"
+    },
+    {
+      "id": "model-identification",
+      "rol": "python-model",
+      "upstream": "src/openzaak/components/zaken/models/identification.py",
+      "lokaal": "baseline/src/openzaak/components/zaken/models/identification.py",
+      "blob": "c67d20c0b5a61db6e0a81826db2ad4f110018c57"
+    },
+    {
+      "id": "model-betrokkenen",
+      "rol": "python-model",
+      "upstream": "src/openzaak/components/zaken/models/betrokkenen.py",
+      "lokaal": "baseline/src/openzaak/components/zaken/models/betrokkenen.py",
+      "blob": "83c08acf84c195ace8fc8a3c69469e693552b8b4"
+    },
+    {
+      "id": "model-objecten",
+      "rol": "python-model",
+      "upstream": "src/openzaak/components/zaken/models/objecten.py",
+      "lokaal": "baseline/src/openzaak/components/zaken/models/objecten.py",
+      "blob": "110f43a19cdb3c0ce01c648448e13e0c5e2c1374"
+    }
+  ],
+  "externeModelbasissen": [
+    "NotitieBaseClass"
+  ],
+  "diagramkern": [
+    "Zaak"
+  ],
+  "vergelijkingen": [
+    {
+      "api": "zaken",
+      "schema": "Zaak",
+      "attribuut": "omschrijving",
+      "model": "Zaak",
+      "veld": "omschrijving",
+      "apiEigenschap": "maxLength",
+      "modelEigenschap": "max_length",
+      "toelichting": "Expliciete vergelijking van dezelfde benoemde eigenschap in de API en de modeldeclaratie; geen algemene semantische gelijkstelling."
+    },
+    {
+      "api": "zaken",
+      "schema": "Zaak",
+      "attribuut": "toelichting",
+      "model": "Zaak",
+      "veld": "toelichting",
+      "apiEigenschap": "maxLength",
+      "modelEigenschap": "max_length",
+      "toelichting": "Expliciete vergelijking van dezelfde benoemde eigenschap in de API en de modeldeclaratie; geen algemene semantische gelijkstelling."
+    }
+  ],
+  "wijzigingsvoorstellen": "publicatie/wijzigingsvoorstellen.json"
+}

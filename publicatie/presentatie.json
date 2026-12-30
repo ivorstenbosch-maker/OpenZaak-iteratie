@@ -1,0 +1,101 @@
+{
+  "start": {
+    "pagina": "registraties"
+  },
+  "modellen": [
+    {
+      "id": "openzaak-zrc",
+      "naam": "Open Zaak · ZRC",
+      "actief": true
+    }
+  ],
+  "methodeviewerUrl": "https://ivorstenbosch-maker.github.io/Modelviewer-Sociaal-Domein/methodeviewer.html",
+  "navigatie": {
+    "labels": {
+      "registraties": "Baseline",
+      "objecttypen": "Objecttypen",
+      "modellen": "Modeldiagram",
+      "implementatievelden": "Implementatievelden",
+      "relaties": "Relaties",
+      "api-operaties": "API-operaties",
+      "api-schemas": "API-schema’s",
+      "attributen": "API-attributen",
+      "bronvergelijking": "Bronvergelijking",
+      "wijzigingsvoorstellen": "Wijzigingsvoorstellen"
+    },
+    "groepen": [
+      [
+        "Baseline",
+        [
+          "registraties",
+          "objecttypen",
+          "implementatievelden",
+          "relaties",
+          "modellen"
+        ]
+      ],
+      [
+        "API-contract",
+        [
+          "api-operaties",
+          "api-schemas",
+          "attributen"
+        ]
+      ],
+      [
+        "Doorontwikkeling",
+        [
+          "bronvergelijking",
+          "wijzigingsvoorstellen"
+        ]
+      ]
+    ],
+    "onderaan": []
+  },
+  "beschrijvingen": {
+    "registraties": "De scope van de bevroren baseline. Geen live raadpleging.",
+    "objecttypen": "Statisch geïdentificeerde modelklassen; geen vastgesteld logisch of conceptueel model. Selecteer een klasse voor velden en broncode.",
+    "implementatievelden": "Direct gedeclareerde velden en descriptoren in de geselecteerde Python-modelklassen. Overerving wordt niet als nieuw veld gekopieerd.",
+    "relaties": "Expliciet gedeclareerde ForeignKey-, OneToOneField- en ManyToManyField-relaties. Geen automatische conceptuele kardinaliteiten.",
+    "modellen": "De afgeleide modelweergave toont expliciete, lokale implementatierelaties rondom de geselecteerde kernklasse.",
+    "api-operaties": "Alle methoden en paden uit de bevroren OpenAPI-specificatie. Open een operatie voor parameters, request, responses en bronverwijzing.",
+    "api-schemas": "Alle benoemde OpenAPI-schema’s, inclusief request-, response-, uitbreidings- en enum-schema’s. Een schema is niet automatisch een logisch objecttype.",
+    "attributen": "Direct gedeclareerde API-eigenschappen per benoemd schema, inclusief inline geneste eigenschappen. Geërfde en gerefereerde eigenschappen worden niet gedupliceerd.",
+    "bronvergelijking": "Expliciete vergelijkingen tussen API- en modelbron, zonder aanname dat beide representaties algemeen gelijk zijn.",
+    "wijzigingsvoorstellen": "De afzonderlijke delta ten opzichte van deze baseline. De oorspronkelijke bron blijft onveranderd."
+  },
+  "paginaActiviteiten": {
+    "registraties": [
+      4
+    ],
+    "objecttypen": [
+      6
+    ],
+    "implementatievelden": [
+      6
+    ],
+    "relaties": [
+      6
+    ],
+    "modellen": [
+      6
+    ],
+    "api-operaties": [
+      7
+    ],
+    "api-schemas": [
+      7
+    ],
+    "attributen": [
+      7
+    ],
+    "bronvergelijking": [
+      6
+    ],
+    "wijzigingsvoorstellen": [
+      5,
+      6,
+      7
+    ]
+  }
+}
