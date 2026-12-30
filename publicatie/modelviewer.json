@@ -1,0 +1,16 @@
+{
+  "viewercontract": "1.0",
+  "outputcontract": "openapi-baseline-1.0",
+  "titel": "Open Zaak — registratiewerkruimte ZRC",
+  "project": "openzaak-zrc",
+  "projectmap": "..",
+  "broncommit": "a3c21e19585d099f06515f8ec65f62d06d04f78c",
+  "bronbasis": "https://github.com/ivorstenbosch-maker/OpenZaak-iteratie/blob/a3c21e19585d099f06515f8ec65f62d06d04f78c",
+  "uitvoer": "../index.html",
+  "bronnen": {
+    "baseline": "baseline.json"
+  },
+  "presentatiebestand": "presentatie.json",
+  "bronvergrendeling": "bronvergrendeling.json",
+  "feedbackafhandeling": "feedbackafhandeling.json"
+}

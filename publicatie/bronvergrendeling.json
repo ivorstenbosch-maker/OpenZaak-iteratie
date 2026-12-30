@@ -1,0 +1,14 @@
+{
+  "bestanden": {
+    "baseline/LICENSE.md": "6f8fd9b773252a8127f4c251cab73784bf2cda361280456208664a87edd477d9",
+    "baseline/src/openzaak/components/zaken/models/betrokkenen.py": "85a8fdc4358f9213f4e009d14c5fe54663a8d78bfcec6fe78a840bda5537265d",
+    "baseline/src/openzaak/components/zaken/models/identification.py": "eaaa088725761c900d865dfb9e4ed07cbca2f475e946c8703302c6753ae88181",
+    "baseline/src/openzaak/components/zaken/models/objecten.py": "b4e133b31281b8c53a1634132d0d9a155d77564f5d258cde5f10919986e6e276",
+    "baseline/src/openzaak/components/zaken/models/zaken.py": "e9cb4aaa0a624934322bdeb4609320f5950b2ff1a1be1f595636832a6eb77691",
+    "baseline/zaken-openapi.yaml": "723e0aa2bc89bf5f57e1eb9247a2e0588dfe64226f58ab8fdff9d17a65ca77ba",
+    "publicatie/baseline.json": "384a321663378f1135a36c00b6350b6a67f461f0150bf59dec7d2f87625da398",
+    "publicatie/feedbackafhandeling.json": "a32ed1608233baee87d2ee4a092f939994fb5620539844d952a299472976ac7f",
+    "publicatie/wijzigingsvoorstellen.json": "ed62c8028faf0b294e32a30424e47fd7b41e4121457e88dc196f020fbb01165c"
+  },
+  "broncommit": "a3c21e19585d099f06515f8ec65f62d06d04f78c"
+}
